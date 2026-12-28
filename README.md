@@ -5,7 +5,8 @@ Logiciel de gestion d'entreprise et de développement commercial, prévu pour un
 - Création de compte et connexion par e-mail / mot de passe (Supabase Auth).
 - Création d'un espace entreprise et rattachement du propriétaire.
 - Modules connectés à Supabase : clients/contacts, produits et services, ventes, dépenses, prospects et tâches.
-- Indicateurs de volume, listes, recherche et formulaires d'ajout.
+- Indicateurs de volume, listes, recherche, formulaires d'ajout, modification et suppression.
+- Blocage explicite des prospects à ne pas contacter.
 - Contrôle d'accès des lignes par les politiques RLS du projet.
 
 ## Configuration locale
