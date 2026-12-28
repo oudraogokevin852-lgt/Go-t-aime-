@@ -1,6 +1,10 @@
 # MY BUSINESS AI
 Logiciel de gestion d'entreprise et de développement commercial, prévu pour une installation dédiée et une livraison exclusive à une seule entreprise.
 
+## Pages
+- `/offer` : page de présentation publique et formulaire de demande commerciale.
+- `/` : espace privé de gestion.
+
 ## Fonctionnalités présentes dans cette version
 - Création de compte et connexion par e-mail / mot de passe (Supabase Auth).
 - Création d'un espace entreprise et rattachement du propriétaire.
@@ -25,7 +29,7 @@ Les prospects doivent être collectés et contactés uniquement avec une base l�
 ## À finaliser avant vente et transfert exclusif
 - Renseigner les variables d'environnement dans l'hébergeur et publier une préversion.
 - Tester inscription, confirmation e-mail, connexion, RLS, formulaires, calculs et parcours complet.
-- Compléter les fonctions avancées (édition/suppression, lignes de facture, export, rôles d'équipe, automatisations IA).
+- Compléter les fonctions avancées (lignes de facture, export, rôles d'équipe, automatisations IA).
 - Configurer le domaine et les e-mails transactionnels si nécessaire.
 - Faire vérifier le contrat de cession/exclusivité, le périmètre du code, les droits, le paiement, la réception et le support.
 
